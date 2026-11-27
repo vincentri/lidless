@@ -1,0 +1,51 @@
+Sources/Lidless/LidlessApp.swift
+  s_e7ec20f8da1bb0::t_f231638a248374 1-39,49-50,53-54,58-59,61-67,69-98,100-103,106-111
+  s_e7ec20f8da1bb0::t_acab5ce57991a6 55-57,60,68,99,104-105
+  s_e7ec20f8da1bb0::t_0ce3b4e8bcfa46 40-48,51-52
+.gitignore
+  s_e7ec20f8da1bb0::t_4f31e7a2e0bfea 1-4
+assets/logo.svg
+  s_e7ec20f8da1bb0::t_bdf933c9518c18 1-45
+Sources/Lidless/Model.swift
+  s_e7ec20f8da1bb0::t_52926f24ae31d2 1-211
+Sources/Lidless/System.swift
+  s_e7ec20f8da1bb0::t_dae330f99624b8 1-25,27-98
+  s_e7ec20f8da1bb0::t_f03076f2dfccff 26
+.github/workflows/release.yml
+  s_e7ec20f8da1bb0::t_d59d100bdcc7ce 1-21
+Tests/LidlessCoreTests/PolicyTests.swift
+  s_e7ec20f8da1bb0::t_bf6d1a8313d900 1-54
+README.md
+  s_e7ec20f8da1bb0::t_e3b88e04c9e2bd 4,6,11,19-20,23-25,32,34,39,42,44-45,47,53,55,62,64,66,80,82,84,86,115-116,118-121,123,132,134,136-138,144-147
+  s_e7ec20f8da1bb0::t_27cc1dc47a3628 1-3,5,7-10,12-18,21-22,26-31,33,35-38,40-41,43,46,48-52,54,56-61,63,65,67-79,81,83,85,87-114,117,122,124-131,133,135,139-143,148
+Sources/lidless-helper/main.swift
+  s_e7ec20f8da1bb0::t_821d4643b04368 1-147
+scripts/bundle.sh
+  s_e7ec20f8da1bb0::t_6c310affaf3bae 1-7,11-14,19-20,22-35,37-48
+  s_e7ec20f8da1bb0::t_458f7499d85c0b 21,36
+  s_e7ec20f8da1bb0::t_75f14f8ba15b47 8-10,15-18
+scripts/render-icon.swift
+  s_e7ec20f8da1bb0::t_6eff8cd7263f5c 1-16
+Package.swift
+  s_e7ec20f8da1bb0::t_ca70819e27eb41 1-13
+Sources/LidlessCore/Core.swift
+  s_e7ec20f8da1bb0::t_a949506a61321a 1-112
+install.sh
+  s_e7ec20f8da1bb0::t_6c7ac140887e61 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "305e512534a8c5aba9ea9baf93052bb3c6b1cc09",
+  "prompts": {},
+  "sessions": {
+    "s_e7ec20f8da1bb0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "77ba3828-8783-4428-b909-4639f5de114b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vincent <sinceritymaiden@hotmail.com>"
+    }
+  }
+}
